@@ -1,0 +1,24 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    <!-- Background Shape -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M20,30 Q20,20 30,20 L70,20 Q80,20 80,30 L80,80 Q80,90 70,90 L30,90 Q20,90 20,80 Z" />
+    <!-- Bag Handle -->
+    <path
+        android:strokeColor="#00897B"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M35,25 Q35,5 50,5 Q65,5 65,25" />
+    <!-- Barcode Stripes -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M35,45h5v25h-5z M45,45h8v25h-8z M58,45h3v25h-3z M65,45h5v25h-5z" />
+    <!-- Accent Line -->
+    <path
+        android:fillColor="#80FFFFFF"
+        android:pathData="M30,35h40v3h-40z" />
+</vector>

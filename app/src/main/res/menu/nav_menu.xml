@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:id="@+id/grp1">
+        <item
+            android:id="@+id/nav_billing"
+            android:icon="@drawable/ic_billing"
+            android:title="@string/menu_billing" />
+    </group>
+    <group android:id="@+id/grp2">
+        <item
+            android:id="@+id/nav_inventory"
+            android:icon="@drawable/ic_inventory"
+            android:title="@string/menu_inventory" />
+    </group>
+    <group android:id="@+id/grp3">
+        <item
+            android:id="@+id/nav_analytics"
+            android:icon="@drawable/ic_analytics"
+            android:title="@string/menu_analytics" />
+    </group>
+    <group android:id="@+id/grp4">
+        <item
+            android:id="@+id/nav_delivery"
+            android:icon="@drawable/ic_delivery"
+            android:title="@string/menu_delivery_tracker" />
+    </group>
+    <group android:id="@+id/grp5">
+        <item
+            android:id="@+id/nav_settings"
+            android:icon="@drawable/ic_settings"
+            android:title="@string/menu_settings" />
+    </group>
+    <group android:id="@+id/grp6">
+    </group>
+</menu>

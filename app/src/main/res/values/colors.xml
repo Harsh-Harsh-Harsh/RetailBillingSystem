@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="brand_green_light">#73D380</color>
+    <color name="brand_green_primary">#30C143</color>
+    <color name="brand_green_dark">#218C30</color>
+    <color name="text_adaptive">#0A2B0F</color>
+    <color name="icon_adaptive">#218C30</color>
+    <color name="menu_item_adaptive">#218C30</color>
+    <color name="menu_drawer_background">#ECF8EE</color>
+    <color name="brand_accent">#31E7A1</color>
+    <color name="brand_background">#C6FFD1</color>
+    <color name="section_background">#DDF9E1</color>
+    <color name="error_red">#D32F2F</color>
+</resources>

@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Retail Billing System</string>
+    <string name="menu_billing">Billing</string>
+    <string name="menu_inventory">Inventory</string>
+    <string name="menu_analytics">Analytics</string>
+    <string name="menu_delivery_tracker">Delivery Tracker</string>
+    <string name="menu_settings">Settings</string>
+</resources>

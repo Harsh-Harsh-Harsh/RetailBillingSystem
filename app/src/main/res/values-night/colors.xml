@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_background">#1A1C19</color>
+    <color name="brand_green_light">#2D322C</color>
+    <color name="text_adaptive">#E1E3DE</color>
+    <color name="icon_adaptive">#73D380</color>
+    <color name="menu_item_adaptive">#73D380</color>
+    <color name="menu_drawer_background">#101211</color>
+    <color name="section_background">#242A25</color>
+</resources>

@@ -1,0 +1,18 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Outer Frame corners -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M3,5V3h2 M19,3h2v2 M3,19v2h2 M19,21h2v-2" />
+    <!-- Barcode lines -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M7,7h2v10H7V7z M11,7h1v10h-1V7z M13,7h3v10h-3V7z M17,7h1v10h-1V7z" />
+    <!-- Scanning beam -->
+    <path
+        android:fillColor="#FF0000"
+        android:pathData="M4,11.5h16v1H4V11.5z" />
+</vector>
